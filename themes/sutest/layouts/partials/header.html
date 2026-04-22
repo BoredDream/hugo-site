@@ -1,0 +1,25 @@
+<header class="header">
+  <div class="header-inner">
+    <a class="site-title" href="{{ "/" | relURL }}">{{ .Site.Title }}</a>
+
+    <button class="menu-toggle" aria-label="菜单" aria-expanded="false">
+      <span class="menu-bar"></span>
+      <span class="menu-bar"></span>
+      <span class="menu-bar"></span>
+    </button>
+
+    <nav class="nav">
+      {{- $currentPage := . -}}
+      {{- range .Site.Menus.main -}}
+        {{- $menuURL := .URL | relURL -}}
+        {{- $isActive := or ($currentPage.IsMenuCurrent "main" .) (and $currentPage.IsHome (eq $menuURL "/")) (eq $currentPage.RelPermalink $menuURL) (eq $currentPage.RelPermalink (printf "%s/" $menuURL)) -}}
+        <a class="nav-link{{ if $isActive }} active{{ end }}" href="{{ $menuURL }}">{{ .Name }}</a>
+      {{- end }}
+    </nav>
+
+    <button class="theme-toggle" aria-label="切换主题">
+      <span class="theme-icon-light">☀️</span>
+      <span class="theme-icon-dark">🌙</span>
+    </button>
+  </div>
+</header>

@@ -1,0 +1,33 @@
+{{ define "main" }}
+  <section class="hero">
+    <h1 class="hero-title">{{ .Site.Title }}</h1>
+    <p class="hero-subtitle">{{ .Site.Params.subtitle }}</p>
+  </section>
+
+  <section class="post-list">
+    {{ $posts := where .Site.RegularPages "Type" "posts" }}
+    {{ range (.Paginate $posts).Pages }}
+    <article class="post-item">
+      <a class="post-title" href="{{ .RelPermalink }}">{{ .Title }}</a>
+      <time class="post-date" datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2006-01-02" }}</time>
+    </article>
+    {{ end }}
+  </section>
+
+  {{ partial "pagination.html" . }}
+
+  {{ with .Site.Params.motto }}
+  <blockquote class="motto">
+    <p>{{ . }}</p>
+  </blockquote>
+  {{ end }}
+
+  {{ with .Site.Params.authorBio }}
+  <section class="author-bio">
+    <a href="{{ "/about" | relURL }}">
+      <strong class="author-name">{{ $.Site.Params.authorName }}</strong>
+      <p class="author-desc">{{ . }}</p>
+    </a>
+  </section>
+  {{ end }}
+{{ end }}

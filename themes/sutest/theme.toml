@@ -1,0 +1,12 @@
+name = "sutest"
+license = "MIT"
+licenselink = ""
+description = "A minimal Hugo theme migrated from Hexo"
+homepage = "https://hzauer.com"
+tags = ["blog", "minimal", "responsive", "dark-mode"]
+features = ["dark-mode", "toc", "responsive"]
+min_version = "0.146.0"
+
+[author]
+  name = "DuKou"
+  homepage = "https://hzauer.com"

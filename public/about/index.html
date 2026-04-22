@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>
+    关于 | Arcadia
+  </title>
+  <meta name="description" content="梦开始的地方">
+  <link rel="stylesheet" href="/css/style.css">
+  <script>
+    (function() {
+      const saved = localStorage.getItem('theme');
+      const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+      if (saved === 'dark' || (!saved && prefersDark)) {
+        document.documentElement.setAttribute('data-theme', 'dark');
+      }
+    })();
+  </script>
+</head>
+<body>
+  <header class="header">
+  <div class="header-inner">
+    <a class="site-title" href="/">Arcadia</a>
+
+    <button class="menu-toggle" aria-label="菜单" aria-expanded="false">
+      <span class="menu-bar"></span>
+      <span class="menu-bar"></span>
+      <span class="menu-bar"></span>
+    </button>
+
+    <nav class="nav"><a class="nav-link" href="/now">Now</a><a class="nav-link" href="/">首页</a><a class="nav-link" href="/archives">归档</a><a class="nav-link" href="/friends">友链</a><a class="nav-link active" href="/about">关于</a>
+    </nav>
+
+    <button class="theme-toggle" aria-label="切换主题">
+      <span class="theme-icon-light">☀️</span>
+      <span class="theme-icon-dark">🌙</span>
+    </button>
+  </div>
+</header>
+
+  <main class="main">
+    
+<article class="page about-page">
+  <header class="about-hero">
+    <h1 class="about-name">DuKou</h1>
+    <p class="about-bio">热爱极简设计与前端开发，相信 Less is More。</p>
+    
+    <div class="about-social">
+      
+        <a href="https://github.com/yourname" target="_blank" rel="noopener" aria-label="GitHub">GitHub</a>
+      
+        <a href="https://twitter.com/yourname" target="_blank" rel="noopener" aria-label="Twitter">Twitter</a>
+      
+        <a href="mailto:yourname@example.com" target="_blank" rel="noopener" aria-label="Email">Email</a>
+      
+    </div>
+    
+  </header>
+  <div class="page-content">
+    <h2 id="关于这个博客">
+  关于这个博客
+  <a href="#%e5%85%b3%e4%ba%8e%e8%bf%99%e4%b8%aa%e5%8d%9a%e5%ae%a2" class="headerlink" title="关于这个博客"></a>
+</h2>
+<p>这是一个从零开始打造的 Hexo 极简主题，参考了 lhcy.org 的风格。</p>
+<h2 id="技术栈">
+  技术栈
+  <a href="#%e6%8a%80%e6%9c%af%e6%a0%88" class="headerlink" title="技术栈"></a>
+</h2>
+<ul>
+<li>Hexo 静态博客框架</li>
+<li>EJS 模板引擎</li>
+<li>原生 CSS（无框架依赖）</li>
+</ul>
+
+  </div>
+</article>
+
+  </main>
+  <footer class="footer">
+  <div class="footer-inner">
+    <span class="icp">萌ICP备 20260001号</span>
+    <span class="site-tagline">只为苍生说人话</span>
+  </div>
+</footer>
+
+  <script src="/js/toc.js"></script>
+  <script>
+    (function() {
+      const themeToggle = document.querySelector('.theme-toggle');
+      if (themeToggle) {
+        themeToggle.addEventListener('click', function() {
+          const html = document.documentElement;
+          const current = html.getAttribute('data-theme');
+          const next = current === 'dark' ? 'light' : 'dark';
+          html.setAttribute('data-theme', next);
+          localStorage.setItem('theme', next);
+        });
+      }
+
+      const menuToggle = document.querySelector('.menu-toggle');
+      const nav = document.querySelector('.nav');
+      if (menuToggle && nav) {
+        menuToggle.addEventListener('click', function() {
+          const isOpen = nav.classList.toggle('open');
+          menuToggle.setAttribute('aria-expanded', String(isOpen));
+        });
+      }
+    })();
+  </script>
+</body>
+</html>

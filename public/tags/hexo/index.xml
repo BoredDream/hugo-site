@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Hexo on Arcadia</title>
+    <link>http://localhost:1313/tags/hexo/</link>
+    <description>Recent content in Hexo on Arcadia</description>
+    <generator>Hugo</generator>
+    <language>zh-CN</language>
+    <lastBuildDate>Mon, 20 Apr 2026 10:00:00 +0800</lastBuildDate>
+    <atom:link href="http://localhost:1313/tags/hexo/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Building a Hexo Theme</title>
+      <link>http://localhost:1313/2026/04/20/building-a-hexo-theme/</link>
+      <pubDate>Mon, 20 Apr 2026 10:00:00 +0800</pubDate>
+      <guid>http://localhost:1313/2026/04/20/building-a-hexo-theme/</guid>
+      <description>&lt;p&gt;In this post, I will walk through the process of building a minimal Hexo theme from scratch.&lt;/p&gt;&#xA;&lt;h2 id=&#34;getting-started&#34;&gt;&#xA;  Getting Started&#xA;  &lt;a href=&#34;#getting-started&#34; class=&#34;headerlink&#34; title=&#34;Getting Started&#34;&gt;&lt;/a&gt;&#xA;&lt;/h2&gt;&#xA;&lt;p&gt;Hexo is a fast, simple and powerful blog framework. To create a custom theme, you need to understand the basic directory structure.&lt;/p&gt;&#xA;&lt;h2 id=&#34;directory-structure&#34;&gt;&#xA;  Directory Structure&#xA;  &lt;a href=&#34;#directory-structure&#34; class=&#34;headerlink&#34; title=&#34;Directory Structure&#34;&gt;&lt;/a&gt;&#xA;&lt;/h2&gt;&#xA;&lt;p&gt;A Hexo theme typically contains the following directories:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;code&gt;layout/&lt;/code&gt; - Template files&lt;/li&gt;&#xA;&lt;li&gt;&lt;code&gt;source/&lt;/code&gt; - Static assets&lt;/li&gt;&#xA;&lt;li&gt;&lt;code&gt;scripts/&lt;/code&gt; - Helper functions&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h2 id=&#34;styling-with-css&#34;&gt;&#xA;  Styling with CSS&#xA;  &lt;a href=&#34;#styling-with-css&#34; class=&#34;headerlink&#34; title=&#34;Styling with CSS&#34;&gt;&lt;/a&gt;&#xA;&lt;/h2&gt;&#xA;&lt;p&gt;I prefer using native CSS with CSS Variables for theming. This keeps the bundle size small and avoids dependency bloat.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

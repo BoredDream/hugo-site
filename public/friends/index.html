@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>
+    友链 | Arcadia
+  </title>
+  <meta name="description" content="梦开始的地方">
+  <link rel="stylesheet" href="/css/style.css">
+  <script>
+    (function() {
+      const saved = localStorage.getItem('theme');
+      const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+      if (saved === 'dark' || (!saved && prefersDark)) {
+        document.documentElement.setAttribute('data-theme', 'dark');
+      }
+    })();
+  </script>
+</head>
+<body>
+  <header class="header">
+  <div class="header-inner">
+    <a class="site-title" href="/">Arcadia</a>
+
+    <button class="menu-toggle" aria-label="菜单" aria-expanded="false">
+      <span class="menu-bar"></span>
+      <span class="menu-bar"></span>
+      <span class="menu-bar"></span>
+    </button>
+
+    <nav class="nav"><a class="nav-link" href="/now">Now</a><a class="nav-link" href="/">首页</a><a class="nav-link" href="/archives">归档</a><a class="nav-link active" href="/friends">友链</a><a class="nav-link" href="/about">关于</a>
+    </nav>
+
+    <button class="theme-toggle" aria-label="切换主题">
+      <span class="theme-icon-light">☀️</span>
+      <span class="theme-icon-dark">🌙</span>
+    </button>
+  </div>
+</header>
+
+  <main class="main">
+    
+<article class="page friends-page">
+  <header class="page-header">
+    <h1 class="page-title">友链</h1>
+  </header>
+  <div class="page-content">
+    <p>这里收录了一些我喜欢的朋友和站点。</p>
+
+  </div>
+  
+  <div class="friend-list">
+    
+    <a class="friend-item" href="https://lhcy.org" target="_blank" rel="noopener">
+      <span class="friend-name">lhcy.org</span>
+      <span class="friend-desc">一个简洁优雅的博客</span>
+    </a>
+    
+    <a class="friend-item" href="https://ruanyifeng.com/blog/" target="_blank" rel="noopener">
+      <span class="friend-name">阮一峰的网络日志</span>
+      <span class="friend-desc">科技爱好者周刊</span>
+    </a>
+    
+    <a class="friend-item" href="https://example.com" target="_blank" rel="noopener">
+      <span class="friend-name">朋友 C</span>
+      <span class="friend-desc">前端开发者，喜欢折腾</span>
+    </a>
+    
+  </div>
+  
+</article>
+
+  </main>
+  <footer class="footer">
+  <div class="footer-inner">
+    <span class="icp">萌ICP备 20260001号</span>
+    <span class="site-tagline">只为苍生说人话</span>
+  </div>
+</footer>
+
+  <script src="/js/toc.js"></script>
+  <script>
+    (function() {
+      const themeToggle = document.querySelector('.theme-toggle');
+      if (themeToggle) {
+        themeToggle.addEventListener('click', function() {
+          const html = document.documentElement;
+          const current = html.getAttribute('data-theme');
+          const next = current === 'dark' ? 'light' : 'dark';
+          html.setAttribute('data-theme', next);
+          localStorage.setItem('theme', next);
+        });
+      }
+
+      const menuToggle = document.querySelector('.menu-toggle');
+      const nav = document.querySelector('.nav');
+      if (menuToggle && nav) {
+        menuToggle.addEventListener('click', function() {
+          const isOpen = nav.classList.toggle('open');
+          menuToggle.setAttribute('aria-expanded', String(isOpen));
+        });
+      }
+    })();
+  </script>
+</body>
+</html>

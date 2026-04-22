@@ -1,0 +1,23 @@
+{{ define "main" }}
+<article class="page">
+  <header class="page-header">
+    <h1 class="page-title">{{ .Title }}</h1>
+  </header>
+  <div class="page-content">
+    {{ .Content }}
+  </div>
+  {{ with .Params.timeline }}
+  <div class="timeline">
+    {{ range . }}
+    <div class="timeline-item">
+      <div class="timeline-marker"></div>
+      <div class="timeline-content">
+        <span class="timeline-date">{{ .date }}</span>
+        <p>{{ .content }}</p>
+      </div>
+    </div>
+    {{ end }}
+  </div>
+  {{ end }}
+</article>
+{{ end }}

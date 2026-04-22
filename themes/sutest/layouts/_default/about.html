@@ -1,0 +1,18 @@
+{{ define "main" }}
+<article class="page about-page">
+  <header class="about-hero">
+    <h1 class="about-name">{{ .Params.name | default .Site.Params.author | default .Site.Params.authorName | default "博主" }}</h1>
+    {{ with .Params.bio }}<p class="about-bio">{{ . }}</p>{{ end }}
+    {{ with .Params.social }}
+    <div class="about-social">
+      {{ range . }}
+        <a href="{{ .url }}" target="_blank" rel="noopener" aria-label="{{ .name }}">{{ .name }}</a>
+      {{ end }}
+    </div>
+    {{ end }}
+  </header>
+  <div class="page-content">
+    {{ .Content }}
+  </div>
+</article>
+{{ end }}

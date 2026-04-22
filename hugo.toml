@@ -1,0 +1,68 @@
+baseURL = 'https://hzauer.com'
+languageCode = 'zh-CN'
+title = 'Arcadia'
+theme = 'sutest'
+
+[params]
+  subtitle = '无忧乡'
+  description = '梦开始的地方'
+  author = 'DuKou'
+  motto = '愿我经历的苦难你不要经历，愿我已有的幸福你触手可及'
+  authorName = '博主'
+  authorBio = '一个热爱极简设计与前端开发的人。'
+  icp = '萌ICP备 20260001号'
+  siteTagline = '只为苍生说人话'
+
+[params.giscus]
+  enable = true
+  repo = ""
+  repoId = ""
+  category = "General"
+  categoryId = ""
+  mapping = "pathname"
+  reactionsEnabled = "1"
+  emitMetadata = "0"
+  theme = "preferred_color_scheme"
+  lang = "zh-CN"
+
+[menu]
+  [[menu.main]]
+    name = 'Now'
+    url = '/now'
+    weight = 10
+  [[menu.main]]
+    name = '首页'
+    url = '/'
+    weight = 20
+  [[menu.main]]
+    name = '归档'
+    url = '/archives'
+    weight = 30
+  [[menu.main]]
+    name = '友链'
+    url = '/friends'
+    weight = 40
+  [[menu.main]]
+    name = '关于'
+    url = '/about'
+    weight = 50
+
+[taxonomies]
+  tag = 'tags'
+  category = 'categories'
+
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = true
+  [markup.highlight]
+    style = 'github'
+    lineNos = true
+    lineNumbersInTable = true
+    codeFences = true
+    guessSyntax = false
+    noClasses = false
+    tabWidth = 2
+
+[permalinks]
+  posts = '/:year/:month/:day/:slug/'

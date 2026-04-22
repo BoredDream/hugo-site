@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>
+    Hello World | Arcadia
+  </title>
+  <meta name="description" content="梦开始的地方">
+  <link rel="stylesheet" href="/css/style.css">
+  <script>
+    (function() {
+      const saved = localStorage.getItem('theme');
+      const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+      if (saved === 'dark' || (!saved && prefersDark)) {
+        document.documentElement.setAttribute('data-theme', 'dark');
+      }
+    })();
+  </script>
+</head>
+<body>
+  <header class="header">
+  <div class="header-inner">
+    <a class="site-title" href="/">Arcadia</a>
+
+    <button class="menu-toggle" aria-label="菜单" aria-expanded="false">
+      <span class="menu-bar"></span>
+      <span class="menu-bar"></span>
+      <span class="menu-bar"></span>
+    </button>
+
+    <nav class="nav"><a class="nav-link" href="/now">Now</a><a class="nav-link" href="/">首页</a><a class="nav-link" href="/archives">归档</a><a class="nav-link" href="/friends">友链</a><a class="nav-link" href="/about">关于</a>
+    </nav>
+
+    <button class="theme-toggle" aria-label="切换主题">
+      <span class="theme-icon-light">☀️</span>
+      <span class="theme-icon-dark">🌙</span>
+    </button>
+  </div>
+</header>
+
+  <main class="main">
+    
+<article class="post">
+  <header class="post-header">
+    <h1 class="post-title">Hello World</h1>
+    <div class="post-meta">
+      <time datetime="2026-04-21">2026-04-21</time>
+      
+      
+    </div>
+  </header>
+
+  
+
+  <button class="toc-toggle" aria-label="目录" aria-expanded="false">
+    <span>目录</span>
+  </button>
+  <aside class="toc-panel" aria-hidden="true">
+    <div class="toc-header">
+      <span>目录</span>
+      <button class="toc-close" aria-label="关闭">✕</button>
+    </div>
+    <div class="toc-body">
+      <nav id="TableOfContents">
+  <ul>
+    <li><a href="#quick-start">Quick Start</a>
+      <ul>
+        <li><a href="#create-a-new-post">Create a new post</a></li>
+        <li><a href="#create-a-new-page">Create a new page</a></li>
+        <li><a href="#generate-static-files">Generate static files</a></li>
+        <li><a href="#deploy-to-remote-sites">Deploy to remote sites</a></li>
+      </ul>
+    </li>
+  </ul>
+</nav>
+    </div>
+  </aside>
+
+
+
+  <div class="post-content">
+    <p>Welcome to <a href="https://hexo.io/" target="_blank" rel="noopener">Hexo</a>
+! This is your very first post. Check <a href="https://hexo.io/docs/" target="_blank" rel="noopener">documentation</a>
+ for more info. If you get any problems when using Hexo, you can find the answer in <a href="https://hexo.io/docs/troubleshooting.html" target="_blank" rel="noopener">troubleshooting</a>
+ or you can ask me on <a href="https://github.com/hexojs/hexo/issues" target="_blank" rel="noopener">GitHub</a>
+.</p>
+<h2 id="quick-start">
+  Quick Start
+  <a href="#quick-start" class="headerlink" title="Quick Start"></a>
+</h2>
+<h3 id="create-a-new-post">
+  Create a new post
+  <a href="#create-a-new-post" class="headerlink" title="Create a new post"></a>
+</h3>
+<div class="highlight"><div class="chroma">
+<table class="lntable"><tr><td class="lntd">
+<pre tabindex="0" class="chroma"><code><span class="lnt">1
+</span></code></pre></td>
+<td class="lntd">
+<pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">$ hexo new <span class="s2">&#34;My New Post&#34;</span>
+</span></span></code></pre></td></tr></table>
+</div>
+</div><p>More info: <a href="https://hexo.io/docs/writing.html" target="_blank" rel="noopener">Writing</a>
+</p>
+<h3 id="create-a-new-page">
+  Create a new page
+  <a href="#create-a-new-page" class="headerlink" title="Create a new page"></a>
+</h3>
+<div class="highlight"><div class="chroma">
+<table class="lntable"><tr><td class="lntd">
+<pre tabindex="0" class="chroma"><code><span class="lnt">1
+</span></code></pre></td>
+<td class="lntd">
+<pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">$ hexo new page <span class="s2">&#34;My New Page&#34;</span>
+</span></span></code></pre></td></tr></table>
+</div>
+</div><p>More info: <a href="https://hexo.io/docs/server.html" target="_blank" rel="noopener">Server</a>
+</p>
+<h3 id="generate-static-files">
+  Generate static files
+  <a href="#generate-static-files" class="headerlink" title="Generate static files"></a>
+</h3>
+<div class="highlight"><div class="chroma">
+<table class="lntable"><tr><td class="lntd">
+<pre tabindex="0" class="chroma"><code><span class="lnt">1
+</span></code></pre></td>
+<td class="lntd">
+<pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">$ hexo generate
+</span></span></code></pre></td></tr></table>
+</div>
+</div><p>More info: <a href="https://hexo.io/docs/generating.html" target="_blank" rel="noopener">Generating</a>
+</p>
+<h3 id="deploy-to-remote-sites">
+  Deploy to remote sites
+  <a href="#deploy-to-remote-sites" class="headerlink" title="Deploy to remote sites"></a>
+</h3>
+<div class="highlight"><div class="chroma">
+<table class="lntable"><tr><td class="lntd">
+<pre tabindex="0" class="chroma"><code><span class="lnt">1
+</span></code></pre></td>
+<td class="lntd">
+<pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">$ hexo deploy
+</span></span></code></pre></td></tr></table>
+</div>
+</div><p>More info: <a href="https://hexo.io/docs/one-command-deployment.html" target="_blank" rel="noopener">Deployment</a>
+</p>
+
+  </div>
+
+  <nav class="post-nav">
+    
+      <a class="post-nav-prev" href="/2026/04/20/building-a-hexo-theme/">
+        <span class="post-nav-label">上一篇</span>
+        <span class="post-nav-title">Building a Hexo Theme</span>
+      </a>
+    
+    
+      <a class="post-nav-next" href="/2026/04/21/hello-world/">
+        <span class="post-nav-label">下一篇</span>
+        <span class="post-nav-title">Hello World</span>
+      </a>
+    
+  </nav>
+
+  
+
+  
+  
+
+  
+
+  
+  
+  
+  
+
+  
+  
+    <section class="recent-posts">
+      <h3 class="section-title">最新文章</h3>
+      <ul>
+        
+          <li>
+            <a href="/2026/04/21/hello-world/">Hello World</a>
+            <span class="post-date">2026-04-21</span>
+          </li>
+        
+          <li>
+            <a href="/2026/04/21/hello-world-hexo/">Hello World</a>
+            <span class="post-date">2026-04-21</span>
+          </li>
+        
+          <li>
+            <a href="/2026/04/20/building-a-hexo-theme/">Building a Hexo Theme</a>
+            <span class="post-date">2026-04-20</span>
+          </li>
+        
+          <li>
+            <a href="/2026/04/19/my-thoughts-on-minimalism/">My Thoughts on Minimalism</a>
+            <span class="post-date">2026-04-19</span>
+          </li>
+        
+      </ul>
+    </section>
+  
+
+  
+<div class="giscus">
+  <script src="https://giscus.app/client.js"
+    data-repo=""
+    data-repo-id=""
+    data-category="General"
+    data-category-id=""
+    data-mapping="pathname"
+    data-reactions-enabled="1"
+    data-emit-metadata="0"
+    data-theme="preferred_color_scheme"
+    data-lang="zh-CN"
+    crossorigin="anonymous"
+    async>
+  </script>
+</div>
+
+
+</article>
+
+
+  </main>
+  <footer class="footer">
+  <div class="footer-inner">
+    <span class="icp">萌ICP备 20260001号</span>
+    <span class="site-tagline">只为苍生说人话</span>
+  </div>
+</footer>
+
+  <script src="/js/toc.js"></script>
+  <script>
+    (function() {
+      const themeToggle = document.querySelector('.theme-toggle');
+      if (themeToggle) {
+        themeToggle.addEventListener('click', function() {
+          const html = document.documentElement;
+          const current = html.getAttribute('data-theme');
+          const next = current === 'dark' ? 'light' : 'dark';
+          html.setAttribute('data-theme', next);
+          localStorage.setItem('theme', next);
+        });
+      }
+
+      const menuToggle = document.querySelector('.menu-toggle');
+      const nav = document.querySelector('.nav');
+      if (menuToggle && nav) {
+        menuToggle.addEventListener('click', function() {
+          const isOpen = nav.classList.toggle('open');
+          menuToggle.setAttribute('aria-expanded', String(isOpen));
+        });
+      }
+    })();
+  </script>
+</body>
+</html>

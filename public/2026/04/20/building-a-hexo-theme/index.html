@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>
+    Building a Hexo Theme | Arcadia
+  </title>
+  <meta name="description" content="梦开始的地方">
+  <link rel="stylesheet" href="/css/style.css">
+  <script>
+    (function() {
+      const saved = localStorage.getItem('theme');
+      const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+      if (saved === 'dark' || (!saved && prefersDark)) {
+        document.documentElement.setAttribute('data-theme', 'dark');
+      }
+    })();
+  </script>
+</head>
+<body>
+  <header class="header">
+  <div class="header-inner">
+    <a class="site-title" href="/">Arcadia</a>
+
+    <button class="menu-toggle" aria-label="菜单" aria-expanded="false">
+      <span class="menu-bar"></span>
+      <span class="menu-bar"></span>
+      <span class="menu-bar"></span>
+    </button>
+
+    <nav class="nav"><a class="nav-link" href="/now">Now</a><a class="nav-link" href="/">首页</a><a class="nav-link" href="/archives">归档</a><a class="nav-link" href="/friends">友链</a><a class="nav-link" href="/about">关于</a>
+    </nav>
+
+    <button class="theme-toggle" aria-label="切换主题">
+      <span class="theme-icon-light">☀️</span>
+      <span class="theme-icon-dark">🌙</span>
+    </button>
+  </div>
+</header>
+
+  <main class="main">
+    
+<article class="post">
+  <header class="post-header">
+    <h1 class="post-title">Building a Hexo Theme</h1>
+    <div class="post-meta">
+      <time datetime="2026-04-20">2026-04-20</time>
+      
+        <span class="meta-sep">·</span>
+        <span class="post-cats">
+          
+            <a href="/categories/tech">tech</a>
+          
+        </span>
+      
+      
+        <span class="meta-sep">·</span>
+        <span class="post-tags">
+          
+            <a href="/tags/hexo">#hexo</a>
+          
+            <a href="/tags/theme">#theme</a>
+          
+            <a href="/tags/frontend">#frontend</a>
+          
+        </span>
+      
+    </div>
+  </header>
+
+  
+
+  <button class="toc-toggle" aria-label="目录" aria-expanded="false">
+    <span>目录</span>
+  </button>
+  <aside class="toc-panel" aria-hidden="true">
+    <div class="toc-header">
+      <span>目录</span>
+      <button class="toc-close" aria-label="关闭">✕</button>
+    </div>
+    <div class="toc-body">
+      <nav id="TableOfContents">
+  <ul>
+    <li><a href="#getting-started">Getting Started</a></li>
+    <li><a href="#directory-structure">Directory Structure</a></li>
+    <li><a href="#styling-with-css">Styling with CSS</a>
+      <ul>
+        <li><a href="#dark-mode-support">Dark Mode Support</a></li>
+      </ul>
+    </li>
+    <li><a href="#responsive-design">Responsive Design</a></li>
+    <li><a href="#conclusion">Conclusion</a></li>
+  </ul>
+</nav>
+    </div>
+  </aside>
+
+
+
+  <div class="post-content">
+    <p>In this post, I will walk through the process of building a minimal Hexo theme from scratch.</p>
+<h2 id="getting-started">
+  Getting Started
+  <a href="#getting-started" class="headerlink" title="Getting Started"></a>
+</h2>
+<p>Hexo is a fast, simple and powerful blog framework. To create a custom theme, you need to understand the basic directory structure.</p>
+<h2 id="directory-structure">
+  Directory Structure
+  <a href="#directory-structure" class="headerlink" title="Directory Structure"></a>
+</h2>
+<p>A Hexo theme typically contains the following directories:</p>
+<ul>
+<li><code>layout/</code> - Template files</li>
+<li><code>source/</code> - Static assets</li>
+<li><code>scripts/</code> - Helper functions</li>
+</ul>
+<h2 id="styling-with-css">
+  Styling with CSS
+  <a href="#styling-with-css" class="headerlink" title="Styling with CSS"></a>
+</h2>
+<p>I prefer using native CSS with CSS Variables for theming. This keeps the bundle size small and avoids dependency bloat.</p>
+<h3 id="dark-mode-support">
+  Dark Mode Support
+  <a href="#dark-mode-support" class="headerlink" title="Dark Mode Support"></a>
+</h3>
+<p>Using <code>data-theme</code> attributes and CSS Variables makes switching between light and dark modes straightforward.</p>
+<h2 id="responsive-design">
+  Responsive Design
+  <a href="#responsive-design" class="headerlink" title="Responsive Design"></a>
+</h2>
+<p>Mobile-first approach with a single-column layout ensures readability across all devices.</p>
+<h2 id="conclusion">
+  Conclusion
+  <a href="#conclusion" class="headerlink" title="Conclusion"></a>
+</h2>
+<p>Building a custom theme is a great way to learn Hexo internals and create a unique reading experience.</p>
+
+  </div>
+
+  <nav class="post-nav">
+    
+      <a class="post-nav-prev" href="/2026/04/19/my-thoughts-on-minimalism/">
+        <span class="post-nav-label">上一篇</span>
+        <span class="post-nav-title">My Thoughts on Minimalism</span>
+      </a>
+    
+    
+      <a class="post-nav-next" href="/2026/04/21/hello-world-hexo/">
+        <span class="post-nav-label">下一篇</span>
+        <span class="post-nav-title">Hello World</span>
+      </a>
+    
+  </nav>
+
+  
+  <div class="post-taxonomy">
+    
+      <div class="taxonomy-group">
+        <span class="taxonomy-label">分类：</span>
+        
+          <a href="/categories/tech">tech</a>
+        
+      </div>
+    
+    
+      <div class="taxonomy-group">
+        <span class="taxonomy-label">标签：</span>
+        
+          <a href="/tags/hexo">#hexo</a>
+        
+          <a href="/tags/theme">#theme</a>
+        
+          <a href="/tags/frontend">#frontend</a>
+        
+      </div>
+    
+  </div>
+  
+
+  
+  
+
+  
+
+  
+  
+  
+  
+
+  
+  
+    <section class="recent-posts">
+      <h3 class="section-title">最新文章</h3>
+      <ul>
+        
+          <li>
+            <a href="/2026/04/21/hello-world/">Hello World</a>
+            <span class="post-date">2026-04-21</span>
+          </li>
+        
+          <li>
+            <a href="/2026/04/21/hello-world-hexo/">Hello World</a>
+            <span class="post-date">2026-04-21</span>
+          </li>
+        
+          <li>
+            <a href="/2026/04/20/building-a-hexo-theme/">Building a Hexo Theme</a>
+            <span class="post-date">2026-04-20</span>
+          </li>
+        
+          <li>
+            <a href="/2026/04/19/my-thoughts-on-minimalism/">My Thoughts on Minimalism</a>
+            <span class="post-date">2026-04-19</span>
+          </li>
+        
+      </ul>
+    </section>
+  
+
+  
+<div class="giscus">
+  <script src="https://giscus.app/client.js"
+    data-repo=""
+    data-repo-id=""
+    data-category="General"
+    data-category-id=""
+    data-mapping="pathname"
+    data-reactions-enabled="1"
+    data-emit-metadata="0"
+    data-theme="preferred_color_scheme"
+    data-lang="zh-CN"
+    crossorigin="anonymous"
+    async>
+  </script>
+</div>
+
+
+</article>
+
+
+  </main>
+  <footer class="footer">
+  <div class="footer-inner">
+    <span class="icp">萌ICP备 20260001号</span>
+    <span class="site-tagline">只为苍生说人话</span>
+  </div>
+</footer>
+
+  <script src="/js/toc.js"></script>
+  <script>
+    (function() {
+      const themeToggle = document.querySelector('.theme-toggle');
+      if (themeToggle) {
+        themeToggle.addEventListener('click', function() {
+          const html = document.documentElement;
+          const current = html.getAttribute('data-theme');
+          const next = current === 'dark' ? 'light' : 'dark';
+          html.setAttribute('data-theme', next);
+          localStorage.setItem('theme', next);
+        });
+      }
+
+      const menuToggle = document.querySelector('.menu-toggle');
+      const nav = document.querySelector('.nav');
+      if (menuToggle && nav) {
+        menuToggle.addEventListener('click', function() {
+          const isOpen = nav.classList.toggle('open');
+          menuToggle.setAttribute('aria-expanded', String(isOpen));
+        });
+      }
+    })();
+  </script>
+</body>
+</html>

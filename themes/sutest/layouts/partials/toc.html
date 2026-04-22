@@ -1,0 +1,15 @@
+{{ $toc := .TableOfContents }}
+{{ if $toc }}
+  <button class="toc-toggle" aria-label="目录" aria-expanded="false">
+    <span>目录</span>
+  </button>
+  <aside class="toc-panel" aria-hidden="true">
+    <div class="toc-header">
+      <span>目录</span>
+      <button class="toc-close" aria-label="关闭">✕</button>
+    </div>
+    <div class="toc-body">
+      {{ $toc }}
+    </div>
+  </aside>
+{{ end }}

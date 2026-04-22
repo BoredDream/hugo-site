@@ -1,0 +1,105 @@
+{{ define "main" }}
+<article class="post">
+  <header class="post-header">
+    <h1 class="post-title">{{ .Title }}</h1>
+    <div class="post-meta">
+      <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2006-01-02" }}</time>
+      {{ if .Params.categories }}
+        <span class="meta-sep">·</span>
+        <span class="post-cats">
+          {{ range .Params.categories }}
+            <a href="{{ "/categories/" | relURL }}{{ . | urlize }}">{{ . }}</a>
+          {{ end }}
+        </span>
+      {{ end }}
+      {{ if .Params.tags }}
+        <span class="meta-sep">·</span>
+        <span class="post-tags">
+          {{ range .Params.tags }}
+            <a href="{{ "/tags/" | relURL }}{{ . | urlize }}">#{{ . }}</a>
+          {{ end }}
+        </span>
+      {{ end }}
+    </div>
+  </header>
+
+  {{ partial "toc.html" . }}
+
+  <div class="post-content">
+    {{ .Content }}
+  </div>
+
+  <nav class="post-nav">
+    {{ if .PrevInSection }}
+      <a class="post-nav-prev" href="{{ .PrevInSection.RelPermalink }}">
+        <span class="post-nav-label">上一篇</span>
+        <span class="post-nav-title">{{ .PrevInSection.Title }}</span>
+      </a>
+    {{ end }}
+    {{ if .NextInSection }}
+      <a class="post-nav-next" href="{{ .NextInSection.RelPermalink }}">
+        <span class="post-nav-label">下一篇</span>
+        <span class="post-nav-title">{{ .NextInSection.Title }}</span>
+      </a>
+    {{ end }}
+  </nav>
+
+  {{ if or .Params.categories .Params.tags }}
+  <div class="post-taxonomy">
+    {{ if .Params.categories }}
+      <div class="taxonomy-group">
+        <span class="taxonomy-label">分类：</span>
+        {{ range .Params.categories }}
+          <a href="{{ "/categories/" | relURL }}{{ . | urlize }}">{{ . }}</a>
+        {{ end }}
+      </div>
+    {{ end }}
+    {{ if .Params.tags }}
+      <div class="taxonomy-group">
+        <span class="taxonomy-label">标签：</span>
+        {{ range .Params.tags }}
+          <a href="{{ "/tags/" | relURL }}{{ . | urlize }}">#{{ . }}</a>
+        {{ end }}
+      </div>
+    {{ end }}
+  </div>
+  {{ end }}
+
+  {{ $relatedCount := .Site.Params.related_posts_count | default 5 }}
+  {{ $recentCount := .Site.Params.recent_posts_count | default 5 }}
+
+  {{ $allPosts := where .Site.RegularPages "Type" "posts" }}
+
+  {{ $relatedPosts := where $allPosts ".Params.categories" "intersect" .Params.categories }}
+  {{ $relatedPosts = complement (slice .) $relatedPosts }}
+  {{ $relatedPosts = first $relatedCount $relatedPosts }}
+  {{ if $relatedPosts }}
+    <section class="related-posts">
+      <h3 class="section-title">猜你喜欢</h3>
+      <ul>
+        {{ range $relatedPosts }}
+          <li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>
+        {{ end }}
+      </ul>
+    </section>
+  {{ end }}
+
+  {{ $recentPosts := first $recentCount ($allPosts.ByDate.Reverse) }}
+  {{ if $recentPosts }}
+    <section class="recent-posts">
+      <h3 class="section-title">最新文章</h3>
+      <ul>
+        {{ range $recentPosts }}
+          <li>
+            <a href="{{ .RelPermalink }}">{{ .Title }}</a>
+            <span class="post-date">{{ .Date.Format "2006-01-02" }}</span>
+          </li>
+        {{ end }}
+      </ul>
+    </section>
+  {{ end }}
+
+  {{ partial "giscus.html" . }}
+</article>
+
+{{ end }}

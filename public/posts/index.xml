@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Posts on Arcadia</title>
+    <link>http://localhost:1313/posts/</link>
+    <description>Recent content in Posts on Arcadia</description>
+    <generator>Hugo</generator>
+    <language>zh-CN</language>
+    <lastBuildDate>Tue, 21 Apr 2026 16:39:10 +0800</lastBuildDate>
+    <atom:link href="http://localhost:1313/posts/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Hello World</title>
+      <link>http://localhost:1313/2026/04/21/hello-world/</link>
+      <pubDate>Tue, 21 Apr 2026 16:39:10 +0800</pubDate>
+      <guid>http://localhost:1313/2026/04/21/hello-world/</guid>
+      <description>&lt;p&gt;Welcome to my blog. This is the first post.&lt;/p&gt;&#xA;&lt;h2 id=&#34;why-i-started-this-blog&#34;&gt;&#xA;  Why I Started This Blog&#xA;  &lt;a href=&#34;#why-i-started-this-blog&#34; class=&#34;headerlink&#34; title=&#34;Why I Started This Blog&#34;&gt;&lt;/a&gt;&#xA;&lt;/h2&gt;&#xA;&lt;p&gt;I have always wanted a place to record my thoughts and share my experiences.&lt;/p&gt;&#xA;&lt;h2 id=&#34;whats-next&#34;&gt;&#xA;  What&amp;rsquo;s Next&#xA;  &lt;a href=&#34;#whats-next&#34; class=&#34;headerlink&#34; title=&#34;What’s Next&#34;&gt;&lt;/a&gt;&#xA;&lt;/h2&gt;&#xA;&lt;p&gt;More content coming soon.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Hello World</title>
+      <link>http://localhost:1313/2026/04/21/hello-world-hexo/</link>
+      <pubDate>Tue, 21 Apr 2026 10:00:00 +0800</pubDate>
+      <guid>http://localhost:1313/2026/04/21/hello-world-hexo/</guid>
+      <description>&lt;p&gt;Welcome to &lt;a href=&#34;https://hexo.io/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Hexo&lt;/a&gt;&#xA;! This is your very first post. Check &lt;a href=&#34;https://hexo.io/docs/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;documentation&lt;/a&gt;&#xA; for more info. If you get any problems when using Hexo, you can find the answer in &lt;a href=&#34;https://hexo.io/docs/troubleshooting.html&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;troubleshooting&lt;/a&gt;&#xA; or you can ask me on &lt;a href=&#34;https://github.com/hexojs/hexo/issues&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;GitHub&lt;/a&gt;&#xA;.&lt;/p&gt;&#xA;&lt;h2 id=&#34;quick-start&#34;&gt;&#xA;  Quick Start&#xA;  &lt;a href=&#34;#quick-start&#34; class=&#34;headerlink&#34; title=&#34;Quick Start&#34;&gt;&lt;/a&gt;&#xA;&lt;/h2&gt;&#xA;&lt;h3 id=&#34;create-a-new-post&#34;&gt;&#xA;  Create a new post&#xA;  &lt;a href=&#34;#create-a-new-post&#34; class=&#34;headerlink&#34; title=&#34;Create a new post&#34;&gt;&lt;/a&gt;&#xA;&lt;/h3&gt;&#xA;&lt;div class=&#34;highlight&#34;&gt;&lt;div class=&#34;chroma&#34;&gt;&#xA;&lt;table class=&#34;lntable&#34;&gt;&lt;tr&gt;&lt;td class=&#34;lntd&#34;&gt;&#xA;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code&gt;&lt;span class=&#34;lnt&#34;&gt;1&#xA;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;&#xA;&lt;td class=&#34;lntd&#34;&gt;&#xA;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-bash&#34; data-lang=&#34;bash&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;$ hexo new &lt;span class=&#34;s2&#34;&gt;&amp;#34;My New Post&amp;#34;&lt;/span&gt;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&#xA;&lt;/div&gt;&#xA;&lt;/div&gt;&lt;p&gt;More info: &lt;a href=&#34;https://hexo.io/docs/writing.html&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Writing&lt;/a&gt;&#xA;&lt;/p&gt;&#xA;&lt;h3 id=&#34;create-a-new-page&#34;&gt;&#xA;  Create a new page&#xA;  &lt;a href=&#34;#create-a-new-page&#34; class=&#34;headerlink&#34; title=&#34;Create a new page&#34;&gt;&lt;/a&gt;&#xA;&lt;/h3&gt;&#xA;&lt;div class=&#34;highlight&#34;&gt;&lt;div class=&#34;chroma&#34;&gt;&#xA;&lt;table class=&#34;lntable&#34;&gt;&lt;tr&gt;&lt;td class=&#34;lntd&#34;&gt;&#xA;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code&gt;&lt;span class=&#34;lnt&#34;&gt;1&#xA;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;&#xA;&lt;td class=&#34;lntd&#34;&gt;&#xA;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-bash&#34; data-lang=&#34;bash&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;$ hexo new page &lt;span class=&#34;s2&#34;&gt;&amp;#34;My New Page&amp;#34;&lt;/span&gt;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&#xA;&lt;/div&gt;&#xA;&lt;/div&gt;&lt;p&gt;More info: &lt;a href=&#34;https://hexo.io/docs/server.html&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Server&lt;/a&gt;&#xA;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Building a Hexo Theme</title>
+      <link>http://localhost:1313/2026/04/20/building-a-hexo-theme/</link>
+      <pubDate>Mon, 20 Apr 2026 10:00:00 +0800</pubDate>
+      <guid>http://localhost:1313/2026/04/20/building-a-hexo-theme/</guid>
+      <description>&lt;p&gt;In this post, I will walk through the process of building a minimal Hexo theme from scratch.&lt;/p&gt;&#xA;&lt;h2 id=&#34;getting-started&#34;&gt;&#xA;  Getting Started&#xA;  &lt;a href=&#34;#getting-started&#34; class=&#34;headerlink&#34; title=&#34;Getting Started&#34;&gt;&lt;/a&gt;&#xA;&lt;/h2&gt;&#xA;&lt;p&gt;Hexo is a fast, simple and powerful blog framework. To create a custom theme, you need to understand the basic directory structure.&lt;/p&gt;&#xA;&lt;h2 id=&#34;directory-structure&#34;&gt;&#xA;  Directory Structure&#xA;  &lt;a href=&#34;#directory-structure&#34; class=&#34;headerlink&#34; title=&#34;Directory Structure&#34;&gt;&lt;/a&gt;&#xA;&lt;/h2&gt;&#xA;&lt;p&gt;A Hexo theme typically contains the following directories:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;code&gt;layout/&lt;/code&gt; - Template files&lt;/li&gt;&#xA;&lt;li&gt;&lt;code&gt;source/&lt;/code&gt; - Static assets&lt;/li&gt;&#xA;&lt;li&gt;&lt;code&gt;scripts/&lt;/code&gt; - Helper functions&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h2 id=&#34;styling-with-css&#34;&gt;&#xA;  Styling with CSS&#xA;  &lt;a href=&#34;#styling-with-css&#34; class=&#34;headerlink&#34; title=&#34;Styling with CSS&#34;&gt;&lt;/a&gt;&#xA;&lt;/h2&gt;&#xA;&lt;p&gt;I prefer using native CSS with CSS Variables for theming. This keeps the bundle size small and avoids dependency bloat.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>My Thoughts on Minimalism</title>
+      <link>http://localhost:1313/2026/04/19/my-thoughts-on-minimalism/</link>
+      <pubDate>Sun, 19 Apr 2026 08:30:00 +0800</pubDate>
+      <guid>http://localhost:1313/2026/04/19/my-thoughts-on-minimalism/</guid>
+      <description>&lt;p&gt;Minimalism is not about owning nothing. It is about owning what matters.&lt;/p&gt;&#xA;&lt;h2 id=&#34;the-philosophy&#34;&gt;&#xA;  The Philosophy&#xA;  &lt;a href=&#34;#the-philosophy&#34; class=&#34;headerlink&#34; title=&#34;The Philosophy&#34;&gt;&lt;/a&gt;&#xA;&lt;/h2&gt;&#xA;&lt;p&gt;Less is more. Removing distractions allows us to focus on what truly brings value to our lives.&lt;/p&gt;&#xA;&lt;h2 id=&#34;digital-minimalism&#34;&gt;&#xA;  Digital Minimalism&#xA;  &lt;a href=&#34;#digital-minimalism&#34; class=&#34;headerlink&#34; title=&#34;Digital Minimalism&#34;&gt;&lt;/a&gt;&#xA;&lt;/h2&gt;&#xA;&lt;p&gt;Applying minimalism to digital spaces means curating the information we consume and the tools we use.&lt;/p&gt;&#xA;&lt;h2 id=&#34;conclusion&#34;&gt;&#xA;  Conclusion&#xA;  &lt;a href=&#34;#conclusion&#34; class=&#34;headerlink&#34; title=&#34;Conclusion&#34;&gt;&lt;/a&gt;&#xA;&lt;/h2&gt;&#xA;&lt;p&gt;Start small. Remove one thing today that does not serve you.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

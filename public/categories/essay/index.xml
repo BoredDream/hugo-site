@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Essay on Arcadia</title>
+    <link>http://localhost:1313/categories/essay/</link>
+    <description>Recent content in Essay on Arcadia</description>
+    <generator>Hugo</generator>
+    <language>zh-CN</language>
+    <lastBuildDate>Tue, 21 Apr 2026 16:39:10 +0800</lastBuildDate>
+    <atom:link href="http://localhost:1313/categories/essay/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Hello World</title>
+      <link>http://localhost:1313/2026/04/21/hello-world/</link>
+      <pubDate>Tue, 21 Apr 2026 16:39:10 +0800</pubDate>
+      <guid>http://localhost:1313/2026/04/21/hello-world/</guid>
+      <description>&lt;p&gt;Welcome to my blog. This is the first post.&lt;/p&gt;&#xA;&lt;h2 id=&#34;why-i-started-this-blog&#34;&gt;&#xA;  Why I Started This Blog&#xA;  &lt;a href=&#34;#why-i-started-this-blog&#34; class=&#34;headerlink&#34; title=&#34;Why I Started This Blog&#34;&gt;&lt;/a&gt;&#xA;&lt;/h2&gt;&#xA;&lt;p&gt;I have always wanted a place to record my thoughts and share my experiences.&lt;/p&gt;&#xA;&lt;h2 id=&#34;whats-next&#34;&gt;&#xA;  What&amp;rsquo;s Next&#xA;  &lt;a href=&#34;#whats-next&#34; class=&#34;headerlink&#34; title=&#34;What’s Next&#34;&gt;&lt;/a&gt;&#xA;&lt;/h2&gt;&#xA;&lt;p&gt;More content coming soon.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>My Thoughts on Minimalism</title>
+      <link>http://localhost:1313/2026/04/19/my-thoughts-on-minimalism/</link>
+      <pubDate>Sun, 19 Apr 2026 08:30:00 +0800</pubDate>
+      <guid>http://localhost:1313/2026/04/19/my-thoughts-on-minimalism/</guid>
+      <description>&lt;p&gt;Minimalism is not about owning nothing. It is about owning what matters.&lt;/p&gt;&#xA;&lt;h2 id=&#34;the-philosophy&#34;&gt;&#xA;  The Philosophy&#xA;  &lt;a href=&#34;#the-philosophy&#34; class=&#34;headerlink&#34; title=&#34;The Philosophy&#34;&gt;&lt;/a&gt;&#xA;&lt;/h2&gt;&#xA;&lt;p&gt;Less is more. Removing distractions allows us to focus on what truly brings value to our lives.&lt;/p&gt;&#xA;&lt;h2 id=&#34;digital-minimalism&#34;&gt;&#xA;  Digital Minimalism&#xA;  &lt;a href=&#34;#digital-minimalism&#34; class=&#34;headerlink&#34; title=&#34;Digital Minimalism&#34;&gt;&lt;/a&gt;&#xA;&lt;/h2&gt;&#xA;&lt;p&gt;Applying minimalism to digital spaces means curating the information we consume and the tools we use.&lt;/p&gt;&#xA;&lt;h2 id=&#34;conclusion&#34;&gt;&#xA;  Conclusion&#xA;  &lt;a href=&#34;#conclusion&#34; class=&#34;headerlink&#34; title=&#34;Conclusion&#34;&gt;&lt;/a&gt;&#xA;&lt;/h2&gt;&#xA;&lt;p&gt;Start small. Remove one thing today that does not serve you.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>
